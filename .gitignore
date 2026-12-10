@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/

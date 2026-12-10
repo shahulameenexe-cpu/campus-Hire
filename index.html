@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusHire - internships and jobs for CS students</title>
+<meta name="description" content="CampusHire helps Computer Science students find internships and entry-level jobs that match their skills.">
+<meta name="theme-color" content="#0c0709">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>Find the openings that fit your skills</h1>
+    <p class="lead">One profile, one place to search. CampusHire lists internships and entry-level jobs for Computer Science students and ranks them against what you can do.</p>
+    <form class="search" id="search-form" role="search">
+      <div><label class="sr-only" for="q">Role, company or skill</label><input id="q" type="search" placeholder="Role, company or skill, e.g. React"></div>
+      <div><label class="sr-only" for="where">City or remote</label><input id="where" type="search" placeholder="City or remote"></div>
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </div>
+</section>
+
+<section class="block" id="openings">
+  <div class="wrap">
+    <h2>Openings</h2>
+    <div class="filters" role="group" aria-label="Filter by type">
+      <button class="chip" data-type="all" aria-pressed="true">All</button>
+      <button class="chip" data-type="Internship" aria-pressed="false">Internships</button>
+      <button class="chip" data-type="Full-time" aria-pressed="false">Full-time</button>
+      <button class="chip" data-type="remote" aria-pressed="false">Remote</button>
+    </div>
+    <p class="muted" id="count" aria-live="polite"></p>
+    <div class="grid" id="results"></div>
+  </div>
+</section>
+
+<section class="block" style="background:var(--web)">
+  <div class="wrap">
+    <h2 id="recommended-title">Recommended for you</h2>
+    <p class="muted" id="notify-note">Matches use your skills first, then interests, job type, location and education.</p>
+    <div class="grid" id="recommended"></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Career tracks</h2>
+    <div class="tracks" id="track-list"></div>
+  </div>
+</section>
+
+<section class="block" style="background:var(--web)">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>Create your profile</h3><p class="muted">Add your name, graduation year, email, a password and your skills.</p></li>
+      <li><h3>Search and save</h3><p class="muted">Filter by role, city or type, open any opening and save the ones you like.</p></li>
+      <li><h3>Check your matches</h3><p class="muted">See each opening ranked by how well it fits your profile, with the reasons listed.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/main.js"></script>
+<script src="connect.js"></script>
+</body>
+</html>
